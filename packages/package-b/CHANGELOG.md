@@ -1,5 +1,11 @@
 # @fransek/package-b
 
+## 0.2.2
+
+### Patch Changes
+
+- [#12](https://github.com/fransek/package-monorepo-template/pull/12) [`d3d471d`](https://github.com/fransek/package-monorepo-template/commit/d3d471d8b52cf587088cdcf29d05331da1e996b5) Thanks [@fransek](https://github.com/fransek)! - Fix module format detection and type declarations. The packages now declare `"type": "module"`, mark `dist/cjs` as CommonJS, ship `types` conditions in `exports`, and use explicit `.js` extensions in the ESM declarations.
+
 ## 0.2.1
 
 ### Patch Changes
